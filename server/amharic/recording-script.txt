@@ -1,0 +1,33 @@
+ClinicSync • Amharic voice recording
+
+Record one continuous take in a quiet room. Use your normal speaking voice and keep the phone at the same distance throughout. Leave two seconds of quiet between lines. Read only the 15 Amharic lines below.
+
+ተራ ቁጥር ኤ
+
+ዜሮ
+
+አንድ
+
+ሁለት
+
+ሶስት
+
+አራት
+
+አምስት
+
+ስድስት
+
+ሰባት
+
+ስምንት
+
+ዘጠኝ
+
+አሁን እባክዎ ወደ ክፍል ቁጥር አንድ ይሂዱ።
+
+አሁን እባክዎ ወደ ክፍል ቁጥር ሁለት ይሂዱ።
+
+አሁን እባክዎ ወደ ክፍል ቁጥር ሶስት ይሂዱ።
+
+አሁን እባክዎ ወደ ክፍል ቁጥር አራት ይሂዱ።

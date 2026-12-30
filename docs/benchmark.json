@@ -1,0 +1,206 @@
+[
+  {
+    "runtime": "v26.3.0",
+    "platform": "win32",
+    "concurrency": 8,
+    "elapsedMs": 2109,
+    "requestsPerSecond": 190,
+    "uniqueVisits": 100,
+    "duplicateCommands": 100,
+    "serverLatencyMs": {
+      "count": 400,
+      "p50": 7.7,
+      "p95": 33.5,
+      "errors": 0,
+      "conflicts": 0,
+      "rejected": 0
+    },
+    "byOperation": {
+      "queue": {
+        "count": 100,
+        "p50": 19.7,
+        "p95": 34.7,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "commands": {
+        "count": 200,
+        "p50": 4.6,
+        "p95": 8.2,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "display": {
+        "count": 100,
+        "p50": 18.4,
+        "p95": 33.8,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "voice": {
+        "count": 0,
+        "p50": null,
+        "p95": null,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      }
+    },
+    "contestedClaims": {
+      "rounds": 100,
+      "rooms": 4,
+      "elapsedMs": 3499,
+      "winners": 100,
+      "conflicts": 300
+    },
+    "combined": {
+      "count": 1000,
+      "p50": 5.4,
+      "p95": 26.9,
+      "errors": 0,
+      "conflicts": 300,
+      "rejected": 0,
+      "replays": 200,
+      "committedEvents": 300
+    }
+  },
+  {
+    "runtime": "v26.3.0",
+    "platform": "win32",
+    "concurrency": 8,
+    "elapsedMs": 3199,
+    "requestsPerSecond": 125,
+    "uniqueVisits": 100,
+    "duplicateCommands": 100,
+    "serverLatencyMs": {
+      "count": 400,
+      "p50": 10.8,
+      "p95": 61.5,
+      "errors": 0,
+      "conflicts": 0,
+      "rejected": 0
+    },
+    "byOperation": {
+      "queue": {
+        "count": 100,
+        "p50": 35.8,
+        "p95": 64.8,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "commands": {
+        "count": 200,
+        "p50": 6,
+        "p95": 11.7,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "display": {
+        "count": 100,
+        "p50": 34.2,
+        "p95": 67.6,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "voice": {
+        "count": 0,
+        "p50": null,
+        "p95": null,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      }
+    },
+    "contestedClaims": {
+      "rounds": 100,
+      "rooms": 4,
+      "elapsedMs": 4402,
+      "winners": 100,
+      "conflicts": 300
+    },
+    "combined": {
+      "count": 1000,
+      "p50": 7.3,
+      "p95": 50.5,
+      "errors": 0,
+      "conflicts": 300,
+      "rejected": 0,
+      "replays": 200,
+      "committedEvents": 300
+    }
+  },
+  {
+    "runtime": "v26.3.0",
+    "platform": "win32",
+    "concurrency": 8,
+    "elapsedMs": 2581,
+    "requestsPerSecond": 155,
+    "uniqueVisits": 100,
+    "duplicateCommands": 100,
+    "serverLatencyMs": {
+      "count": 400,
+      "p50": 10.2,
+      "p95": 37.6,
+      "errors": 0,
+      "conflicts": 0,
+      "rejected": 0
+    },
+    "byOperation": {
+      "queue": {
+        "count": 100,
+        "p50": 19.4,
+        "p95": 43.1,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "commands": {
+        "count": 200,
+        "p50": 5.3,
+        "p95": 15.2,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "display": {
+        "count": 100,
+        "p50": 19.8,
+        "p95": 41.6,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "voice": {
+        "count": 0,
+        "p50": null,
+        "p95": null,
+        "errors": 0,
+        "conflicts": 0,
+        "rejected": 0
+      }
+    },
+    "contestedClaims": {
+      "rounds": 100,
+      "rooms": 4,
+      "elapsedMs": 4497,
+      "winners": 100,
+      "conflicts": 300
+    },
+    "combined": {
+      "count": 1000,
+      "p50": 6.8,
+      "p95": 27.5,
+      "errors": 0,
+      "conflicts": 300,
+      "rejected": 0,
+      "replays": 200,
+      "committedEvents": 300
+    }
+  }
+]

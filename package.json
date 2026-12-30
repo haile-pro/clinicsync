@@ -1,0 +1,56 @@
+{
+  "name": "clinicsync",
+  "version": "0.3.0",
+  "private": true,
+  "description": "A resilient multi-workstation outpatient queue with offline check-in",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"npm run api:dev\" \"vite\"",
+    "api:dev": "tsx watch --tsconfig tsconfig.server.json server/main.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.server.json",
+    "build": "npm run typecheck && tsc -p tsconfig.server.json && vite build && node scripts/shell.mjs",
+    "build:demo": "vite build --mode showcase --base ./ --outDir dist/showcase && node scripts/shell.mjs --showcase",
+    "check:release": "node scripts/release.mjs",
+    "test:demo": "playwright test -c playwright.showcase.ts",
+    "preview:demo": "vite preview --outDir dist/showcase --host 127.0.0.1 --port 4199 --strictPort",
+    "start": "node dist/api/server/main.js",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "benchmark": "node scripts/benchmark.mjs",
+    "format:check": "prettier --check client server shared tests e2e showcase-tests scripts *.ts *.json *.html",
+    "format": "prettier --write client server shared tests e2e showcase-tests scripts *.ts *.json *.html"
+  },
+  "dependencies": {
+    "@echogarden/espeak-ng-emscripten": "^0.3.5",
+    "@electric-sql/pglite": "^0.3.14",
+    "@fontsource-variable/geist": "^5.2.5",
+    "@fontsource-variable/noto-sans-ethiopic": "^6.0.0",
+    "@nestjs/common": "^11.1.9",
+    "@nestjs/core": "^11.1.9",
+    "@nestjs/platform-express": "^11.1.9",
+    "dexie": "^4.2.1",
+    "lucide-react": "^0.561.0",
+    "pg": "^8.16.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.4",
+    "@types/pg": "^8.16.0",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "concurrently": "^9.2.1",
+    "prettier": "^3.7.4",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}

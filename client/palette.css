@@ -1,0 +1,77 @@
+/* Shared by reception and the public board. Keep the data layer more opaque. */
+:root {
+  --canvas: #e6f3fb;
+  --ink: #08293e;
+  --body: #15374d;
+  --muted: #425f72;
+  --line: #7ca9bf50;
+  --hairline: #83acc542;
+  --primary: #008566;
+  --accent-text: #006351;
+  --accent-soft: #c7f6ee;
+  --hover: #e0f7f7;
+  --success: #006356;
+  --success-soft: #cef8ea;
+  --warning: #834100;
+  --warning-soft: #fff0d5;
+  --consultation: #1548ac;
+  --consultation-soft: #deecff;
+  --danger: #ab2c33;
+  --focus: #00678a;
+
+  --glass: linear-gradient(134deg, #ffffffbc, #ffffff70 52%, #f8fdff96);
+  --sheet: linear-gradient(126deg, #ffffffe3, #ffffffa6);
+  --edge: #fffffff5;
+  --frost: blur(16px) saturate(109%);
+  --veil: blur(5px);
+  --shadow:
+    inset 0 2px 1px #fff, inset 1px 0 3px #ffffffda, inset -1px -2px 3px #ffffffcc,
+    0 12px 24px -7px #315b8533, 0 2px 5px #528dad0f;
+  --control: linear-gradient(153deg, #ffffffd9, #ffffff63 78%, #ffffffad);
+  --control-shadow: inset 0 1px 2px white, inset 0 -1px 2px #ffffffeb, 0 3px 7px #3a67921c;
+  --action-fill: linear-gradient(180deg, #17b499 0%, #00846c 19%, #007761 54%, #007b63 80%, #00af89);
+  --action-hover: linear-gradient(180deg, #13ab91, #00836e 15%, #006654 62%, #00775e 85%, #019f81);
+  --action-shadow:
+    inset 0 2px 3px #ffffffa3, inset 0 -2px 4px #57ffd9a8, inset 1px 0 3px #54ffd7,
+    inset -1px 0 3px #54ffd7, 0 0 0 1px #00987b80, 0 5px 14px #00978233;
+}
+
+/* A single static backdrop gives the panels light to diffuse, including offline. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    url('/light.svg') center / 100% 100% no-repeat,
+    radial-gradient(ellipse 32% 38% at 88% 11%, #c2e7ee, transparent),
+    radial-gradient(ellipse 24% 39% at 24% 45%, #d4eff3, transparent),
+    radial-gradient(ellipse 55% 53% at 96% 56%, #bbddf9, transparent),
+    radial-gradient(ellipse 33% 45% at 6% 83%, #d4eff8, transparent),
+    linear-gradient(128deg, #deeffc, #edf5ff 26%, #d4ebfc 49%, #eef7fc 70%, #d4edf8);
+}
+
+/* Keep foreground text opaque if the platform cannot blur what is behind a menu. */
+@supports not (backdrop-filter: blur(1px)) {
+  :root {
+    --sheet: white;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce), (forced-colors: active), print {
+  :root {
+    --glass: white;
+    --sheet: white;
+    --control: white;
+    --frost: none;
+    --veil: none;
+    --line: #b7ceda;
+    --edge: #adc6d4;
+    --shadow: none;
+    --control-shadow: none;
+  }
+  body::before {
+    display: none;
+  }
+}

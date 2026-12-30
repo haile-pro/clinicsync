@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="edge">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".54" stop-color="white" stop-opacity=".95"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2=".22" y2=".65">
+      <stop stop-color="#5da3de" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#71bfed" stop-opacity=".28"/>
+      <stop offset=".42" stop-color="#9aeee7" stop-opacity=".34"/>
+      <stop offset=".68" stop-color="#ffffff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="frost" x="-15%" y="-50%" width="130%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <path id="crest" d="M 318 36 C 655 78 647 248 951 46 S 1452 3 1630 -166"/>
+    <path id="drift" d="M 100 1100 C 652 922 720 1180 1030 965 S 1451 747 1660 732"/>
+  </defs>
+  <g filter="url(#frost)">
+    <path d="M -80 400 Q 194 -10 444 68 T 962 17 L 1218 -80 L -80 -80Z" fill="url(#ribbon)" opacity=".8"/>
+    <path d="M 276 40 C 655 78 647 248 951 46 S 1452 3 1630 -166 V 520 C 998 31 574 642 276 40" fill="url(#ribbon)"/>
+    <use href="#crest" x="7" y="26" stroke="#87bddb" stroke-opacity=".6" stroke-width="38" fill="none"/>
+    <use href="#crest" stroke="#ffffff" stroke-width="24" fill="none"/>
+    <use href="#crest" x="95" y="70" stroke="#fff" stroke-opacity=".86" stroke-width="21" fill="none"/>
+    <use href="#drift" y="60" stroke="url(#ribbon)" stroke-width="190" fill="none"/>
+    <use href="#drift" stroke="#fff" stroke-width="29" fill="none"/>
+  </g>
+  <g fill="none" stroke="url(#edge)" stroke-width="2">
+    <use href="#crest"/>
+    <use href="#crest" x="116" y="42" opacity=".32"/>
+    <path d="M 605 149 C 938 177 915 -62 1344 -24" opacity=".7"/>
+    <use href="#drift"/>
+    <use href="#drift" x="220" y="75" opacity=".6"/>
+  </g>
+</svg>

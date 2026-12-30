@@ -1,0 +1,15 @@
+{
+  "name": "ClinicSync · Outpatient queue",
+  "short_name": "ClinicSync",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e6f3fb",
+  "theme_color": "#e6f3fb",
+  "icons": [
+    {
+      "src": "./mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "noEmit": false,
+    "rootDir": ".",
+    "outDir": "dist/api",
+    "types": ["node"]
+  },
+  "include": ["server", "shared", "tests"]
+}

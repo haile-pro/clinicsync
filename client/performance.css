@@ -1,0 +1,320 @@
+.monitoring {
+  font-variant-numeric: tabular-nums;
+}
+.monitor-tools,
+.monitor-tools > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+}
+.monitor-tools {
+  margin: 0 0 18px;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.monitor-tools.panel {
+  padding: 11px 16px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+}
+.monitor-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 11px;
+  font-size: 13px;
+  font-weight: 560;
+  border-radius: 20px;
+  box-shadow: inset 0 1px 2px white;
+}
+.monitor-state i {
+  background: var(--dot);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.monitor-state.paused {
+  --dot: #607b8d;
+  background: #ebf0f4;
+  color: var(--body);
+}
+.monitor-tools button {
+  height: 36px;
+  font-size: 14px;
+}
+.monitor-tools button svg {
+  width: 16px;
+  height: 16px;
+}
+.method {
+  font-size: 13px;
+  color: var(--muted);
+}
+.monitoring .metric-line {
+  margin-top: auto;
+  padding-top: 12px;
+}
+.monitoring .metric {
+  display: flex;
+  flex-direction: column;
+}
+.monitoring .metric strong {
+  font-size: clamp(22px, 2vw, 30px);
+}
+.performance-grid {
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.monitoring .performance-grid .panel,
+.monitoring .breakdown {
+  background: var(--sheet);
+}
+.process dl {
+  padding: 20px 21px;
+  border: none;
+  gap: 13px;
+}
+.process dd {
+  font-weight: 630;
+  white-space: nowrap;
+}
+.traffic .plot {
+  height: 145px;
+  padding: 0 24px;
+  display: flex;
+  gap: 1.5%;
+  background: repeating-linear-gradient(
+    to top,
+    transparent 0px,
+    transparent 35px,
+    var(--hairline) 35px,
+    var(--hairline) 36px
+  );
+}
+.bar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+  min-width: 0;
+}
+.bar b {
+  font-size: 11px;
+  font-weight: 510;
+  padding-bottom: 4px;
+}
+.bar i {
+  width: 100%;
+  max-width: 28px;
+  border-radius: 5px 5px 0 0;
+  background: var(--line);
+}
+.bar i[data-active='true'] {
+  background: linear-gradient(to top, #007a68, #10ba9b);
+  box-shadow:
+    inset 0 1px 2px #ffffff6e,
+    0 1px 3px #007d6e22;
+}
+.axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 22px 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.metrics-scroll {
+  overflow-x: auto;
+}
+.breakdown {
+  overflow: hidden;
+}
+.breakdown table {
+  display: table;
+  min-width: 650px;
+}
+.breakdown thead {
+  display: table-header-group;
+}
+.breakdown th:nth-child(4) {
+  display: table-cell;
+}
+.breakdown tbody {
+  display: table-row-group;
+}
+.breakdown tr {
+  display: table-row;
+  cursor: default;
+}
+.breakdown td,
+.breakdown th {
+  height: 45px;
+  padding: 0 12px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  text-align: right;
+  white-space: nowrap;
+}
+.breakdown tr td:first-child,
+.breakdown tr th:first-child {
+  text-align: left;
+  padding-left: 23px;
+  font-weight: 550;
+}
+.breakdown tr td:last-child,
+.breakdown tr th:last-child {
+  padding-right: 24px;
+}
+.breakdown tr:last-child td {
+  border: none;
+}
+.method {
+  margin-top: 15px;
+  max-width: 103ch;
+}
+@media (max-width: 1100px) {
+  .performance-grid {
+    grid-template-columns: 1.5fr 1fr;
+  }
+  .monitoring .metric-name {
+    font-size: 12px;
+  }
+}
+@media (max-width: 830px) {
+  .performance-grid {
+    grid-template-columns: 1fr;
+  }
+  .monitoring .summary {
+    grid-template-columns: 1fr 1fr;
+  }
+  .monitoring .metric-name {
+    white-space: normal;
+  }
+  .bar b {
+    font-size: 9px;
+  }
+  .performance-grid .panel {
+    min-width: 0;
+  }
+}
+@media (max-width: 760px) {
+  .monitor-tools.panel {
+    gap: 10px;
+    padding: 12px;
+  }
+  .monitor-tools .monitor-state {
+    font-size: 12px;
+  }
+  .monitoring .metric strong {
+    font-size: 22px;
+    overflow-wrap: anywhere;
+  }
+  .monitoring .metric-line {
+    padding-top: 7px;
+  }
+  .performance-grid {
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .monitoring .section-top {
+    flex-wrap: wrap;
+    padding: 14px 15px;
+  }
+  .process dl {
+    padding: 16px;
+    gap: 12px;
+  }
+  .breakdown table,
+  .breakdown tbody {
+    display: block;
+    min-width: 0;
+  }
+  .breakdown thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .breakdown tbody tr {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 14px 16px 16px;
+    gap: 10px;
+  }
+  .breakdown tr:last-child {
+    border: none;
+  }
+  .breakdown tr td,
+  .breakdown tr td:last-child,
+  .breakdown tr td:first-child {
+    display: block;
+    width: auto;
+    height: auto;
+    padding: 0;
+    text-align: left;
+    border: none;
+    font-size: 14px;
+    font-weight: 580;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  .breakdown tr td:first-child {
+    grid-column: 1/-1;
+    font-size: 15px;
+    font-weight: 640;
+  }
+  .breakdown td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 480;
+    margin-bottom: 3px;
+  }
+}
+@media (max-width: 595px) {
+  .monitor-tools.panel > div {
+    flex: 1 1 100%;
+  }
+  .monitor-tools button {
+    flex: 1;
+  }
+  .traffic .plot {
+    padding-inline: 16px;
+  }
+  .axis {
+    margin-inline: 16px;
+  }
+  .monitoring .section-top > span {
+    font-size: 11.5px;
+  }
+  .monitoring .section-top h2 {
+    font-size: 15px;
+  }
+  .monitoring .section-top .tile {
+    width: 26px;
+    height: 26px;
+  }
+  .monitoring .section-top .tile svg {
+    width: 15px;
+    height: 15px;
+  }
+  .monitoring .metric-name {
+    font-size: 11.5px;
+  }
+  .monitoring .metric-name span {
+    height: 24px;
+    width: 24px;
+  }
+  .monitoring .metric-name svg {
+    height: 16px;
+    width: 16px;
+  }
+}
